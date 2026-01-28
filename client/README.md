@@ -2,6 +2,8 @@
 
 Nach dem Öffnen des TCP Servers muss man sich mit dem Display verbinden. Dafür muss clientseitig folgende statische IP gesetzt werden:
 
+|Einstellung | Wert|
+|------------|-----:|
 | IPv4 | 192.168.4.2 |
 | Netzmaske | 255.255.255.0 |
 | Gateway | 192.168.4.1 |
@@ -11,8 +13,10 @@ Das angebotene Netzwerk heißt 'Display'
 # Daten an das Display senden
 
 Zur Kommunikation muss nur das Python Skript ausgeführt werden. Es gibt flgende Kommandozeilenparameter:
-| -f | Pfad zur Bilddatei, muss gesetzt werden |
-| -g | Wenn gesetzt, wird das Bild mit vier Graustufen zezeihnet |
+```
+ -f  Pfad zur Bilddatei, muss gesetzt werden |
+ -g  Wenn gesetzt, wird das Bild mit vier Graustufen gezeichnet
+```
 
 # Texte and das Display senden
 
