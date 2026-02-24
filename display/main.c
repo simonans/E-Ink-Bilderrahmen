@@ -90,7 +90,7 @@ void server_session(Image* image) {
 
     gpio_put(SERVER_LED, true);
 
-    while (!image->new_image && start_server) { //Normalerweise hier AND, aber button funktioniert noch nicht richtig
+    while (!image->new_image && start_server) { 
         cyw43_arch_poll();
         // you can poll as often as you like, however if you have nothing else to do you can
         // choose to sleep until either a specified time, or cyw43_arch_poll() has work to do:
